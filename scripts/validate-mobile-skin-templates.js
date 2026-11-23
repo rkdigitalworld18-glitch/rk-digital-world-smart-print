@@ -48,6 +48,7 @@ for (const model of db.models) {
 }
 
 assert.match(html, /\/data\/mobile-skin-templates\.json/, 'page loads the template database');
+assert.match(html, /for\(const item of modelCatalog/, 'database models and aliases populate the model search suggestions');
 assert.doesNotMatch(html, /function cameraProfile|const layouts=/, 'no generic guessed camera layouts');
 assert.match(html, /manualCutoutsConfirmed/, 'manual cutouts require explicit confirmation');
 assert.match(html, /function collectManualCutouts/, 'manual geometry parser exists');
