@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-23",
   "policy": {
     "verifiedRequires": [
       "Exact manufacturer model/variant identification",
@@ -199,6 +199,294 @@
         }
       ],
       "notes": "The two colour variants have different thickness values. No official camera, flash, sensor or microphone cutout coordinates were found."
+    },
+    {
+      "id": "samsung-galaxy-s25-ultra-india-sm-s938b",
+      "name": "Samsung Galaxy S25 Ultra",
+      "aliases": [
+        "Galaxy S25 Ultra",
+        "Samsung S25 Ultra",
+        "SM-S938BZKBINS",
+        "SM-S938B"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India Titanium Black product listing (SM-S938BZKBINS)",
+      "dimensionsMm": {
+        "height": 162.8,
+        "width": 77.6,
+        "thickness": 8.2
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 4,
+        "flash": "Rear LED flash",
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-island perimeter and radii",
+        "All four lens centres and opening diameters",
+        "Flash centre and diameter",
+        "Rear sensor and microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "Samsung India official Galaxy S25 Ultra specifications",
+          "url": "https://www.samsung.com/in/multistore/in_corporate/feature.SM-S938BZKBINS/",
+          "supports": [
+            "Exact India SM-S938B product variant",
+            "162.8 × 77.6 × 8.2 mm dimensions",
+            "Four rear camera specifications",
+            "Rear LED flash"
+          ]
+        },
+        {
+          "label": "Samsung Newsroom India Galaxy S25 series",
+          "url": "https://news.samsung.com/in/samsung-galaxy-s25-series-sets-the-standard-of-ai-phone-as-a-true-ai-companion",
+          "supports": [
+            "Galaxy S25 Ultra model family",
+            "Official product specifications"
+          ]
+        }
+      ],
+      "notes": "Manufacturer specification dimensions and camera/flash presence are known; precise rear cutout geometry and body corner profile are not published. Not machine-ready."
+    },
+    {
+      "id": "motorola-moto-g96-5g-india",
+      "name": "Motorola moto g96 5G",
+      "aliases": [
+        "Moto G96 5G",
+        "Motorola G96",
+        "moto g96"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India model",
+      "dimensionsMm": {
+        "height": 161.86,
+        "width": 73.26,
+        "thickness": 7.93
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 2,
+        "flash": "Single LED flash",
+        "rearSensors": null,
+        "microphones": 2
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-island perimeter and radii",
+        "Each lens centre and diameter",
+        "Flash centre and opening diameter",
+        "Rear microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "Motorola Support India official moto g96 5G specifications",
+          "url": "https://en-in.support.motorola.com/app/answers/detail/a_id/192658/~/specifications---moto-g96-5g",
+          "supports": [
+            "Exact moto g96 5G India specifications",
+            "161.86 × 73.26 × 7.93 mm dimensions",
+            "Two rear cameras",
+            "Single LED flash",
+            "Two microphones"
+          ]
+        }
+      ],
+      "notes": "Body dimensions and hardware counts sourced; no complete back cutout coordinate drawing located. Not machine-ready."
+    },
+    {
+      "id": "motorola-signature-india",
+      "name": "Motorola Signature",
+      "aliases": [
+        "Motorola Signature India",
+        "motorola signature",
+        "Motorola Signature 2026"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India Signature listing, SKU 610",
+      "dimensionsMm": {
+        "height": 162.1,
+        "width": 76.4,
+        "thickness": 6.99
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 3,
+        "flash": "LED flash",
+        "rearSensors": [
+          "Multispectral 3-in-1 light sensor"
+        ],
+        "microphones": 3
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-island perimeter and radii",
+        "All lens centres and diameters",
+        "Multispectral sensor opening coordinates",
+        "Flash opening",
+        "Microphone openings"
+      ],
+      "sources": [
+        {
+          "label": "Motorola India official Signature product specification (SKU 610)",
+          "url": "https://www.motorola.in/smartphones-motorola-signature/p?skuId=610",
+          "supports": [
+            "India Motorola Signature SKU",
+            "162.1 × 76.4 × 6.99 mm body dimensions",
+            "Three rear cameras",
+            "Multispectral sensor",
+            "LED flash"
+          ]
+        },
+        {
+          "label": "Motorola Support official Signature specifications",
+          "url": "https://en-us.support.motorola.com/app/answers/detail/a_id/191001",
+          "supports": [
+            "Three rear camera hardware",
+            "Multispectral sensor",
+            "Three microphones",
+            "Official model specifications"
+          ]
+        }
+      ],
+      "notes": "Hardware and body measurements are manufacturer-sourced, but camera/sensor openings and corner radius are not geometrically documented. Not machine-ready."
+    },
+    {
+      "id": "motorola-edge-70-pro-india",
+      "name": "Motorola Edge 70 Pro",
+      "aliases": [
+        "moto edge 70 pro",
+        "Motorola Edge70 Pro",
+        "Edge 70 Pro"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India product listing; thickness differs by finish",
+      "dimensionsMm": {
+        "height": 162.7,
+        "width": 75.6,
+        "thickness": null
+      },
+      "variants": [
+        {
+          "name": "Silk-inspired finish",
+          "dimensionsMm": {
+            "height": 162.7,
+            "width": 75.6,
+            "thickness": 6.99
+          }
+        },
+        {
+          "name": "Suit-inspired finish",
+          "dimensionsMm": {
+            "height": 162.7,
+            "width": 75.6,
+            "thickness": 6.99
+          }
+        },
+        {
+          "name": "Acetate finish",
+          "dimensionsMm": {
+            "height": 162.7,
+            "width": 75.6,
+            "thickness": 7.29
+          }
+        }
+      ],
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 3,
+        "flash": "LED flash",
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-island perimeter and radii",
+        "All lens centres and diameters",
+        "Flash opening",
+        "Rear sensor and microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "Motorola India official Edge 70 Pro product specification",
+          "url": "https://www.motorola.in/smartphones-motorola-edge-70-pro/p?skuId=642",
+          "supports": [
+            "Exact India Edge 70 Pro listing",
+            "162.7 × 75.6 × 6.99 mm Silk/Suit finishes",
+            "7.29 mm Acetate finish",
+            "Rear camera specifications"
+          ]
+        }
+      ],
+      "notes": "Finish-dependent thickness preserved. Rear cutout coordinates and corner profile are missing. Not machine-ready."
+    },
+    {
+      "id": "motorola-moto-g37-india",
+      "name": "Motorola moto g37",
+      "aliases": [
+        "Moto G37",
+        "Motorola G37",
+        "moto g37 5G"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India product listing (Nautical Blue/Impenetrable/Capri)",
+      "dimensionsMm": {
+        "height": 166.23,
+        "width": 76.5,
+        "thickness": 7.85
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 1,
+        "flash": "LED flash",
+        "rearSensors": [
+          "2-in-1 ambient light/flicker detector"
+        ],
+        "microphones": 2
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-island perimeter and radii",
+        "Main lens centre and opening diameter",
+        "Light sensor opening coordinates",
+        "Flash centre and diameter",
+        "Microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "Motorola India official moto g37 product specifications",
+          "url": "https://www.motorola.in/smartphones-moto-g37/p",
+          "supports": [
+            "India moto g37 model",
+            "166.23 × 76.50 × 7.85 mm dimensions",
+            "50 MP rear camera",
+            "LED flash",
+            "Two microphones"
+          ]
+        },
+        {
+          "label": "Motorola Support official moto g37 specifications",
+          "url": "https://en-us.support.motorola.com/app/answers/detail/a_id/192322/p/30",
+          "supports": [
+            "Rear camera and 2-in-1 light sensor",
+            "Two microphones",
+            "Body dimensions"
+          ]
+        }
+      ],
+      "notes": "The sensor, lens, flash and microphone opening positions are not published. Not machine-ready."
     }
   ]
 }
