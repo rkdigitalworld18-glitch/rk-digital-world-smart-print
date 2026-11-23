@@ -33,6 +33,9 @@ async function loadTemplateDatabase(){
   const data=await res.json();
   if(!Array.isArray(data.models))throw new Error('Template database format invalid');
   modelCatalog=data.models;
+  const suggestions=$('models'),known=new Set(Array.from(suggestions.options).map(o=>norm(o.value)));
+  for(const item of modelCatalog){for(const value of [item.name,...(item.aliases||[])]){if(value&&!known.has(norm(value))){const option=document.createElement('option');option.value=value;suggestions.appendChild(option);known.add(norm(value));}}}
+
   $('catalogStatus').textContent=modelCatalog.length+' sourced model records loaded; none are factory-verified yet.';
  }catch(e){
   modelCatalog=[];
