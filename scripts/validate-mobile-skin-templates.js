@@ -47,6 +47,23 @@ for (const model of db.models) {
   }
 }
 
+
+const newlyAddedIds = [
+  'samsung-galaxy-a56-5g-india-sm-a566',
+  'samsung-galaxy-a36-5g-india-sm-a366',
+  'oneplus-13r-india',
+  'oneplus-nord-4-india',
+  'oppo-reno13-pro-5g-india-cph2697',
+  'oppo-reno13-5g-india-cph2689',
+  'realme-14-pro-5g-india',
+];
+for (const id of newlyAddedIds) {
+  const model = db.models.find(item => item.id === id);
+  assert.ok(model, 'new research model present: ' + id);
+  assert.equal(model.status, 'unverified', 'new research models remain unverified: ' + id);
+  assert.equal(model.machineReady, false, 'new research models cannot be machine-ready: ' + id);
+}
+
 assert.match(html, /\/data\/mobile-skin-templates\.json/, 'page loads the template database');
 assert.match(html, /for\(const item of modelCatalog/, 'database models and aliases populate the model search suggestions');
 assert.doesNotMatch(html, /function cameraProfile|const layouts=/, 'no generic guessed camera layouts');
