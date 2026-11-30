@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "policy": {
     "verifiedRequires": [
       "Exact manufacturer model/variant identification",
@@ -487,6 +487,416 @@
         }
       ],
       "notes": "The sensor, lens, flash and microphone opening positions are not published. Not machine-ready."
+    },
+    {
+      "id": "samsung-galaxy-a56-5g-india-sm-a566",
+      "name": "Samsung Galaxy A56 5G",
+      "aliases": [
+        "Galaxy A56 5G",
+        "Samsung A56",
+        "SM-A566E",
+        "SM-A566EZGHINS",
+        "SM-A566EDBZINS"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India Galaxy A56 5G (SM-A566E family)",
+      "dimensionsMm": {
+        "height": 162.2,
+        "width": 77.5,
+        "thickness": 7.4
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 3,
+        "flash": "Rear camera flash listed",
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-module perimeter and radii",
+        "Each lens centre and opening diameter",
+        "Flash centre and opening diameter",
+        "Any rear sensor openings",
+        "Rear microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "Samsung India Galaxy A56 5G official product specifications",
+          "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a56-5g-awesome-olive-256gb-sm-a566ezghins/",
+          "supports": [
+            "India SM-A566E family variant",
+            "162.2 × 77.5 × 7.4 mm body dimensions",
+            "Triple rear camera specification",
+            "Rear camera flash"
+          ]
+        },
+        {
+          "label": "Samsung India Galaxy A56 5G official specifications",
+          "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a56-5g-awesome-lightgray-128gb-sm-a566ezazins/",
+          "supports": [
+            "50 MP + 12 MP + 5 MP rear cameras",
+            "Rear camera flash"
+          ]
+        }
+      ],
+      "notes": "Manufacturer specifications provide the body dimensions and camera hardware list, but not measured back-surface opening coordinates. Not machine-ready."
+    },
+    {
+      "id": "samsung-galaxy-a36-5g-india-sm-a366",
+      "name": "Samsung Galaxy A36 5G",
+      "aliases": [
+        "Galaxy A36 5G",
+        "Samsung A36",
+        "SM-A366E",
+        "SM-A366EDBJINS",
+        "SM-A366ELVKINS"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India Galaxy A36 5G (SM-A366E family)",
+      "dimensionsMm": {
+        "height": 162.9,
+        "width": 78.2,
+        "thickness": 7.4
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 3,
+        "flash": "Rear camera flash listed",
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-module perimeter and radii",
+        "Each lens centre and opening diameter",
+        "Flash centre and opening diameter",
+        "Any rear sensor openings",
+        "Rear microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "Samsung India Galaxy A36 5G official product specifications",
+          "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a36-5g-awesome-sapphire-blue-128gb-sm-a366edbjins/",
+          "supports": [
+            "India Galaxy A36 5G variant",
+            "162.9 × 78.2 × 7.4 mm body dimensions",
+            "Rear camera specification and flash presence"
+          ]
+        },
+        {
+          "label": "Samsung India Galaxy A36 5G official product specifications",
+          "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a36-5g-awesome-lavender-256gb-sm-a366elvkins/",
+          "supports": [
+            "Physical dimensions",
+            "India product variant"
+          ]
+        }
+      ],
+      "notes": "Manufacturer body dimensions are sourced. Exact rear opening coordinates and corner profile are not published in the cited specification pages."
+    },
+    {
+      "id": "oneplus-13r-india",
+      "name": "OnePlus 13R",
+      "aliases": [
+        "OnePlus 13R India",
+        "OnePlus 13R 5G",
+        "13R"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India OnePlus 13R",
+      "dimensionsMm": {
+        "height": 161.72,
+        "width": 75.77,
+        "thickness": 8.02
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 3,
+        "flash": "Dual LED flash",
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-module perimeter and radii",
+        "Each lens centre and opening diameter",
+        "Both flash-emitter opening coordinates",
+        "Any rear sensor openings",
+        "Rear microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "OnePlus India official OnePlus 13R specifications",
+          "url": "https://www.oneplus.in/13r/specs",
+          "supports": [
+            "India OnePlus 13R product",
+            "16.17 × 7.58 × 0.80 cm body dimensions",
+            "Rear camera hardware specification"
+          ]
+        },
+        {
+          "label": "OnePlus Global official OnePlus 13R specifications",
+          "url": "https://www.oneplus.com/global/13r/specs",
+          "supports": [
+            "161.72 × 75.77 × 8.02 mm body dimensions",
+            "Rear camera system specification"
+          ]
+        }
+      ],
+      "notes": "Body dimensions and camera-system information are manufacturer sourced; precise camera and flash opening geometry is not published."
+    },
+    {
+      "id": "oneplus-nord-4-india",
+      "name": "OnePlus Nord 4",
+      "aliases": [
+        "OnePlus Nord 4 India",
+        "Nord 4",
+        "Nord4"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India OnePlus Nord 4",
+      "dimensionsMm": {
+        "height": 162.6,
+        "width": 75,
+        "thickness": 7.99
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 2,
+        "flash": "Dual LED flash",
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-module perimeter and radii",
+        "Both lens centres and opening diameters",
+        "Both flash-emitter opening coordinates",
+        "Any rear sensor openings",
+        "Rear microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "OnePlus India official Nord 4 specifications",
+          "url": "https://www.oneplus.in/nord-4/specs",
+          "supports": [
+            "India Nord 4 product",
+            "162.6 × 75.0 × 8.0 mm dimensions",
+            "Two rear cameras and dual LED flash"
+          ]
+        }
+      ],
+      "notes": "Official body dimensions and rear camera hardware are listed; physical cutout coordinates and corner profile are not published."
+    },
+    {
+      "id": "oppo-reno13-pro-5g-india-cph2697",
+      "name": "OPPO Reno13 Pro 5G",
+      "aliases": [
+        "OPPO Reno13 Pro",
+        "Reno13 Pro 5G",
+        "CPH2697"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India CPH2697, Graphite Grey / Mist Lavender",
+      "dimensionsMm": {
+        "height": 162.73,
+        "width": 76.55,
+        "thickness": 7.55
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 3,
+        "flash": null,
+        "rearSensors": null,
+        "microphones": 3
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Body corner radius/profile",
+        "Camera-module perimeter and radii",
+        "Each lens centre and opening diameter",
+        "Flash centre and opening diameter",
+        "Any rear sensor openings",
+        "Three microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "OPPO India official Reno13 Pro 5G specifications (CPH2697)",
+          "url": "https://www.oppo.com/in/smartphones/series-reno/reno13-pro/specs/",
+          "supports": [
+            "Exact India CPH2697 variant",
+            "Approximately 162.73 × 76.55 × 7.55 mm body dimensions",
+            "Rear camera specification",
+            "Three-microphone system"
+          ]
+        }
+      ],
+      "notes": "The official specifications provide approximate body dimensions and camera/microphone hardware; no complete physical opening drawing was located."
+    },
+    {
+      "id": "oppo-reno13-5g-india-cph2689",
+      "name": "OPPO Reno13 5G",
+      "aliases": [
+        "OPPO Reno13",
+        "Reno13 5G",
+        "CPH2689"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India CPH2689",
+      "dimensionsMm": {
+        "height": 157.9,
+        "width": 74.73,
+        "thickness": null
+      },
+      "cornerRadiusMm": null,
+      "variants": [
+        {
+          "name": "Ivory White",
+          "dimensionsMm": {
+            "height": 157.9,
+            "width": 74.73,
+            "thickness": 7.24
+          }
+        },
+        {
+          "name": "Luminous Blue",
+          "dimensionsMm": {
+            "height": 157.9,
+            "width": 74.73,
+            "thickness": 7.29
+          }
+        },
+        {
+          "name": "Sky Blue",
+          "dimensionsMm": {
+            "height": 157.9,
+            "width": 74.73,
+            "thickness": 7.24
+          }
+        }
+      ],
+      "rearFeatures": {
+        "cameraModules": 3,
+        "flash": null,
+        "rearSensors": null,
+        "microphones": 3
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Colour variant must be confirmed for thickness",
+        "Body corner radius/profile",
+        "Camera-module perimeter and radii",
+        "Each lens centre and opening diameter",
+        "Flash centre and opening diameter",
+        "Any rear sensor openings",
+        "Three microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "OPPO India official Reno13 5G specifications (CPH2689)",
+          "url": "https://www.oppo.com/in/smartphones/series-reno/reno13/specs/",
+          "supports": [
+            "Exact India CPH2689 variant",
+            "Approximately 157.9 × 74.73 mm body dimensions",
+            "Colour-specific thickness values"
+          ]
+        },
+        {
+          "label": "OPPO India Reno13 series launch announcement",
+          "url": "https://www.oppo.com/in/newsroom/press/oppo-reno-13-series-launched-india/",
+          "supports": [
+            "Rear camera system",
+            "Tri-microphone system",
+            "Variant thickness information"
+          ]
+        }
+      ],
+      "notes": "The official page reports colour-specific thickness values. Back openings and body corner profile remain unmeasured."
+    },
+    {
+      "id": "realme-14-pro-5g-india",
+      "name": "realme 14 Pro 5G",
+      "aliases": [
+        "realme 14 Pro",
+        "Realme 14 Pro 5G",
+        "RMX5051"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India realme 14 Pro 5G",
+      "dimensionsMm": {
+        "height": 162.8,
+        "width": 74.9,
+        "thickness": null
+      },
+      "cornerRadiusMm": null,
+      "variants": [
+        {
+          "name": "Jaipur Pink",
+          "dimensionsMm": {
+            "height": 162.8,
+            "width": 74.9,
+            "thickness": 7.6
+          }
+        },
+        {
+          "name": "Pearl White",
+          "dimensionsMm": {
+            "height": 162.8,
+            "width": 74.9,
+            "thickness": 7.6
+          }
+        },
+        {
+          "name": "Suede Grey",
+          "dimensionsMm": {
+            "height": 162.8,
+            "width": 74.9,
+            "thickness": 7.8
+          }
+        }
+      ],
+      "rearFeatures": {
+        "cameraModules": 2,
+        "flash": null,
+        "rearSensors": null,
+        "microphones": 2
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Colour variant must be confirmed for thickness",
+        "Body corner radius/profile",
+        "Camera-module perimeter and radii",
+        "Each lens centre and opening diameter",
+        "Flash centre and opening diameter",
+        "Any rear sensor openings",
+        "Microphone opening coordinates"
+      ],
+      "sources": [
+        {
+          "label": "realme India official realme 14 Pro 5G specifications",
+          "url": "https://www.realme.com/in/realme-14-pro-5g/specs",
+          "supports": [
+            "India realme 14 Pro 5G variant",
+            "162.8 × 74.9 mm body dimensions",
+            "Colour-specific thickness",
+            "Rear camera system",
+            "Dual microphones"
+          ]
+        }
+      ],
+      "notes": "Manufacturer dimensions vary by colour finish. Camera and microphone information is not a coordinate-level cutout drawing."
     }
   ]
 }
