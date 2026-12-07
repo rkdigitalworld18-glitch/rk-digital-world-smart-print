@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "policy": {
     "verifiedRequires": [
       "Exact manufacturer model/variant identification",
@@ -897,6 +897,68 @@
         }
       ],
       "notes": "Manufacturer dimensions vary by colour finish. Camera and microphone information is not a coordinate-level cutout drawing."
+    },
+    {
+      "id": "samsung-galaxy-s26-ultra-us-sm-s948u",
+      "name": "Samsung Galaxy S26 Ultra",
+      "aliases": [
+        "Galaxy S26 Ultra",
+        "Samsung S26 Ultra",
+        "SM-S948U"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "United States model identifier SM-S948U; market-specific retail SKU not asserted",
+      "dimensionsMm": {
+        "height": 163.6,
+        "width": 78.1,
+        "thickness": 7.9
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 4,
+        "flash": "Rear LED flash",
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Measured body corner radius/profile",
+        "Rear camera-platform perimeter and corner radii",
+        "All four rear lens centres and opening diameters",
+        "Flash centre and opening diameter",
+        "Rear sensor opening coordinates",
+        "Rear microphone opening coordinates",
+        "Exact rear-surface datum and coordinate origin"
+      ],
+      "sources": [
+        {
+          "label": "Samsung Newsroom — Galaxy S26 series specifications",
+          "url": "https://news.samsung.com/us/samsung-unveils-galaxy-s26-series-most-intuitive-galaxy-ai-phone-yet/",
+          "supports": [
+            "Galaxy S26 Ultra model identity",
+            "78.1 × 163.6 × 7.9 mm body dimensions",
+            "Four rear camera specifications"
+          ]
+        },
+        {
+          "label": "Samsung official sustainability LCA report — model SM-S948U",
+          "url": "https://www.samsung.com/global/sustainability/policy-file/AYVhR1k6BicAIx95/LCA%20Results%20for%20Smartphones.pdf",
+          "supports": [
+            "Exact model identifier SM-S948U",
+            "163.6 × 78.1 × 7.9 mm body dimensions"
+          ]
+        },
+        {
+          "label": "Samsung Business UK Galaxy S26 Ultra specifications",
+          "url": "https://www.samsung.com/uk/business/smartphones/galaxy-s/galaxy-s26-ultra-sky-blue-256gb-sm-s948blbdeub/",
+          "supports": [
+            "Galaxy S26 Ultra camera and sensor specifications",
+            "163.6 × 78.1 × 7.9 mm physical specification"
+          ]
+        }
+      ],
+      "notes": "Manufacturer sources provide model dimensions and camera system details, but not a complete, dimensioned rear skin cutting drawing with every opening centre and diameter. Body-only reference; not suitable for automatic camera cutting."
     }
   ]
 }
