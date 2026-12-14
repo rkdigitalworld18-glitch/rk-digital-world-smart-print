@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "policy": {
     "verifiedRequires": [
       "Exact manufacturer model/variant identification",
@@ -959,6 +959,108 @@
         }
       ],
       "notes": "Manufacturer sources provide model dimensions and camera system details, but not a complete, dimensioned rear skin cutting drawing with every opening centre and diameter. Body-only reference; not suitable for automatic camera cutting."
+    },
+    {
+      "id": "google-pixel-10-pro-gehn3-india",
+      "name": "Google Pixel 10 Pro",
+      "aliases": [
+        "Pixel 10 Pro",
+        "Pixel 10 Pro",
+        "GEHN3"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India Google Store model GEHN3",
+      "dimensionsMm": {
+        "height": 152.8,
+        "width": 72,
+        "thickness": 8.6
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 3,
+        "flash": null,
+        "rearSensors": [
+          "Multi-zone LDAF sensor",
+          "Spectral and flicker sensor"
+        ],
+        "microphones": 3
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Measured body corner radius/profile",
+        "Camera-bar/island perimeter, position and corner geometry",
+        "Each of three rear lens centres and physical opening diameters",
+        "Flash opening position and diameter",
+        "LDAF and spectral/flicker sensor opening coordinates",
+        "All three microphone opening coordinates and identification of rear-facing openings",
+        "Rear-surface coordinate origin and datum"
+      ],
+      "sources": [
+        {
+          "label": "Google Store India official Pixel 10 Pro / Pro XL technical specifications",
+          "url": "https://store.google.com/in/product/pixel_10_pro_specs?hl=en-IN",
+          "supports": [
+            "Exact Pixel model name and model-specific network identifier",
+            "152.8 × 72 × 8.6 mm body dimensions",
+            "Triple rear camera system",
+            "Multi-zone LDAF and spectral/flicker sensors",
+            "Three microphones (total device count; physical positions not supplied)"
+          ]
+        }
+      ],
+      "notes": "Official specifications identify overall dimensions and rear hardware inventory, but do not provide a dimensioned rear-surface drawing or cutout coordinates. Body dimensions only; not machine-ready."
+    },
+    {
+      "id": "google-pixel-10-pro-xl-g45ry-india",
+      "name": "Google Pixel 10 Pro XL",
+      "aliases": [
+        "Pixel 10 Pro XL",
+        "Pixel 10 Pro XL",
+        "G45RY"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "India Google Store model G45RY",
+      "dimensionsMm": {
+        "height": 162.8,
+        "width": 76.6,
+        "thickness": 8.5
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 3,
+        "flash": null,
+        "rearSensors": [
+          "Multi-zone LDAF sensor",
+          "Spectral and flicker sensor"
+        ],
+        "microphones": 3
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Measured body corner radius/profile",
+        "Camera-bar/island perimeter, position and corner geometry",
+        "Each of three rear lens centres and physical opening diameters",
+        "Flash opening position and diameter",
+        "LDAF and spectral/flicker sensor opening coordinates",
+        "All three microphone opening coordinates and identification of rear-facing openings",
+        "Rear-surface coordinate origin and datum"
+      ],
+      "sources": [
+        {
+          "label": "Google Store India official Pixel 10 Pro / Pro XL technical specifications",
+          "url": "https://store.google.com/in/product/pixel_10_pro_specs?hl=en-IN",
+          "supports": [
+            "Exact Pixel model name and model-specific network identifier",
+            "162.8 × 76.6 × 8.5 mm body dimensions",
+            "Triple rear camera system",
+            "Multi-zone LDAF and spectral/flicker sensors",
+            "Three microphones (total device count; physical positions not supplied)"
+          ]
+        }
+      ],
+      "notes": "Official specifications identify overall dimensions and rear hardware inventory, but do not provide a dimensioned rear-surface drawing or cutout coordinates. Body dimensions only; not machine-ready."
     }
   ]
 }
