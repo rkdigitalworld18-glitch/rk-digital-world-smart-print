@@ -57,6 +57,8 @@ const newlyAddedIds = [
   'oppo-reno13-5g-india-cph2689',
   'realme-14-pro-5g-india',
   'samsung-galaxy-s26-ultra-us-sm-s948u',
+  'google-pixel-10-pro-gehn3-india',
+  'google-pixel-10-pro-xl-g45ry-india',
 ];
 for (const id of newlyAddedIds) {
   const model = db.models.find(item => item.id === id);
