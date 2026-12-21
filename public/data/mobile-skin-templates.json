@@ -1080,7 +1080,7 @@
       },
       "cornerRadiusMm": null,
       "rearFeatures": {
-        "cameraModules": 1,
+        "cameraModules": 2,
         "additionalSensor": null,
         "flash": null,
         "rearSensors": null,
@@ -1136,7 +1136,7 @@
       },
       "cornerRadiusMm": null,
       "rearFeatures": {
-        "cameraModules": 1,
+        "cameraModules": 3,
         "additionalSensor": null,
         "flash": "Rear camera flash",
         "rearSensors": null,
@@ -1212,7 +1212,7 @@
       ],
       "cornerRadiusMm": null,
       "rearFeatures": {
-        "cameraModules": 1,
+        "cameraModules": 3,
         "additionalSensor": null,
         "flash": null,
         "rearSensors": null,
