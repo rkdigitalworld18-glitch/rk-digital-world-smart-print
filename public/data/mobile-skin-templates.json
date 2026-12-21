@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-21",
   "policy": {
     "verifiedRequires": [
       "Exact manufacturer model/variant identification",
@@ -1061,6 +1061,196 @@
         }
       ],
       "notes": "Official specifications identify overall dimensions and rear hardware inventory, but do not provide a dimensioned rear-surface drawing or cutout coordinates. Body dimensions only; not machine-ready."
+    },
+    {
+      "id": "google-pixel-10a-india-2026",
+      "name": "Google Pixel 10a",
+      "aliases": [
+        "Pixel 10a",
+        "Google Pixel 10a",
+        "Pixel10a"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "Google Store India Pixel 10a 128GB/256GB listing (2026)",
+      "dimensionsMm": {
+        "height": 153.9,
+        "width": 73,
+        "thickness": 9
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 1,
+        "additionalSensor": null,
+        "flash": null,
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Measured body corner radius/profile",
+        "Rear camera-bar/island perimeter, position and corner geometry",
+        "Each rear lens centre and physical opening diameter",
+        "Flash opening position and diameter",
+        "Any rear sensor opening coordinates",
+        "Rear microphone opening coordinates",
+        "Rear-surface coordinate origin and datum"
+      ],
+      "sources": [
+        {
+          "label": "Google Store India official Pixel 10a specifications",
+          "url": "https://store.google.com/in/product/pixel_10a_specs?hl=en-IN",
+          "supports": [
+            "Exact Pixel 10a model identity",
+            "153.9 × 73.0 × 9.0 mm body dimensions",
+            "Rear camera system specifications; no dimensioned cutout drawing"
+          ]
+        },
+        {
+          "label": "Google Pixel phone hardware specifications",
+          "url": "https://support.google.com/pixelphone/answer/7158570?hl=en-IN",
+          "supports": [
+            "Pixel 10a 2026 model and body dimensions",
+            "Camera and device hardware inventory"
+          ]
+        }
+      ],
+      "notes": "Manufacturer specifications provide body dimensions and camera feature inventory but no dimensioned rear-surface cutout coordinates. Body dimensions only; not machine-ready."
+    },
+    {
+      "id": "samsung-galaxy-a27-5g-india-sm-a276b",
+      "name": "Samsung Galaxy A27 5G",
+      "aliases": [
+        "Galaxy A27 5G",
+        "Samsung A27 5G",
+        "SM-A276B",
+        "SM-A276BZKGINS"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "Samsung India Galaxy A27 5G SM-A276BZKGINS",
+      "dimensionsMm": {
+        "height": 162.4,
+        "width": 78.2,
+        "thickness": 7.8
+      },
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 1,
+        "additionalSensor": null,
+        "flash": "Rear camera flash",
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Measured body corner radius/profile",
+        "Rear camera-island perimeter, position and corner geometry",
+        "Each of three rear lens centres and physical opening diameters",
+        "Flash opening position and diameter",
+        "Rear sensor opening coordinates if present",
+        "Rear microphone opening coordinates",
+        "Rear-surface coordinate origin and datum"
+      ],
+      "sources": [
+        {
+          "label": "Samsung India official Galaxy A27 5G specifications",
+          "url": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkgins/",
+          "supports": [
+            "Exact India model code SM-A276BZKGINS",
+            "162.4 × 78.2 × 7.8 mm body dimensions",
+            "50 MP + 5 MP + 2 MP rear cameras",
+            "Rear camera flash and listed sensors"
+          ]
+        },
+        {
+          "label": "Samsung Newsroom India Galaxy A27 5G",
+          "url": "https://news.samsung.com/in/samsung-galaxy-a27-5g-brings-an-immersive-display-and-awesome-intelligence-to-more-users",
+          "supports": [
+            "Galaxy A27 5G model identity",
+            "162.4 × 78.2 × 7.8 mm dimensions",
+            "Triple rear camera specifications"
+          ]
+        }
+      ],
+      "notes": "Official sources establish the exact India variant and overall dimensions, but do not publish camera, flash, sensor or microphone opening coordinates. Body dimensions only; not machine-ready."
+    },
+    {
+      "id": "oneplus-15-india",
+      "name": "OnePlus 15",
+      "aliases": [
+        "OnePlus 15",
+        "OnePlus15",
+        "OnePlus 15 Infinite Black",
+        "OnePlus 15 Sand Storm"
+      ],
+      "status": "unverified",
+      "machineReady": false,
+      "variant": "OnePlus 15; India/global specification lists finish-dependent thickness",
+      "dimensionsMm": {
+        "height": 161.42,
+        "width": 76.67,
+        "thickness": 8.2
+      },
+      "variants": [
+        {
+          "name": "Infinite Black / Ultra Violet",
+          "dimensionsMm": {
+            "height": 161.42,
+            "width": 76.67,
+            "thickness": 8.2
+          }
+        },
+        {
+          "name": "Sand Storm",
+          "dimensionsMm": {
+            "height": 161.42,
+            "width": 76.67,
+            "thickness": 8.1
+          }
+        }
+      ],
+      "cornerRadiusMm": null,
+      "rearFeatures": {
+        "cameraModules": 1,
+        "additionalSensor": null,
+        "flash": null,
+        "rearSensors": null,
+        "microphones": null
+      },
+      "geometry": null,
+      "missingGeometry": [
+        "Measured body corner radius/profile",
+        "Rear camera-island perimeter, position and corner geometry",
+        "Each of three rear lens centres and physical opening diameters",
+        "Flash opening position and diameter",
+        "Any rear sensor opening coordinates",
+        "Rear microphone opening coordinates",
+        "Rear-surface coordinate origin and datum"
+      ],
+      "sources": [
+        {
+          "label": "OnePlus India official OnePlus 15 launch and specifications",
+          "url": "https://www.oneplus.in/launch/oneplus-15",
+          "supports": [
+            "OnePlus 15 model identity",
+            "161.42 × 76.67 mm body dimensions",
+            "8.20 mm and 8.10 mm finish-dependent thickness",
+            "Triple 50 MP rear camera system"
+          ]
+        },
+        {
+          "label": "OnePlus official OnePlus 15 specifications",
+          "url": "https://www.oneplus.com/us/15/specs",
+          "supports": [
+            "Exact OnePlus 15 model",
+            "161.42 × 76.67 mm dimensions",
+            "Finish-dependent 8.20 mm / 8.10 mm thickness",
+            "Rear camera hardware inventory"
+          ]
+        }
+      ],
+      "notes": "OnePlus publishes overall dimensions and camera specifications but not a dimensioned rear-surface drawing or cutout coordinates. Finish-dependent thickness is recorded as variants. Not machine-ready."
     }
   ]
 }
