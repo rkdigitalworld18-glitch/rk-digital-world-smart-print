@@ -59,6 +59,9 @@ const newlyAddedIds = [
   'samsung-galaxy-s26-ultra-us-sm-s948u',
   'google-pixel-10-pro-gehn3-india',
   'google-pixel-10-pro-xl-g45ry-india',
+  'google-pixel-10a-india-2026',
+  'samsung-galaxy-a27-5g-india-sm-a276b',
+  'oneplus-15-india',
 ];
 for (const id of newlyAddedIds) {
   const model = db.models.find(item => item.id === id);
